@@ -1,0 +1,26 @@
+# venv/
+# node_modules/
+# __pycache__/
+# *.pyc
+# .env
+# .pytest_cache/
+# frontend/dist/
+twiggy_genie_v1/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Evaluation artifacts
+evals/results/
